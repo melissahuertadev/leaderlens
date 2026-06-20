@@ -1,0 +1,314 @@
+[
+  {
+    "id": 1,
+    "text": {
+      "en": "A new team member is assigned a task with strict quality standards and little prior experience. What do you do?",
+      "es": "Un nuevo integrante recibe una tarea con estándares de calidad estrictos y poca experiencia previa. ¿Qué haces?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Define the steps, set checkpoints, and monitor closely until the basics are reliable.", "es": "Defines los pasos, estableces puntos de control y haces seguimiento cercano hasta que lo básico sea confiable." } },
+      { "value": "S2", "text": { "en": "Explain the standards, demonstrate the process, and coach them through early attempts.", "es": "Explicas los estándares, muestras el proceso y lo acompañas durante los primeros intentos." } },
+      { "value": "S3", "text": { "en": "Ask what support they need and encourage them to decide how they will learn the task.", "es": "Preguntas qué apoyo necesita y lo animas a decidir cómo aprenderá la tarea." } },
+      { "value": "S4", "text": { "en": "Assign the outcome and let them manage the approach independently.", "es": "Asignas el resultado y dejas que gestione el enfoque con independencia." } }
+    ]
+  },
+  {
+    "id": 2,
+    "text": {
+      "en": "A capable contributor has lost confidence after a visible mistake. What is your best response?",
+      "es": "Una persona capaz perdió confianza después de un error visible. ¿Cuál es tu mejor respuesta?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Take over the plan and give precise instructions to prevent another mistake.", "es": "Tomas control del plan y das instrucciones precisas para evitar otro error." } },
+      { "value": "S2", "text": { "en": "Review what happened, clarify expectations, and coach them toward a better next attempt.", "es": "Revisas lo ocurrido, aclaras expectativas y le das coaching para un mejor próximo intento." } },
+      { "value": "S3", "text": { "en": "Listen, rebuild confidence, and involve them in choosing the recovery plan.", "es": "Escuchas, reconstruyes confianza y lo involucras en elegir el plan de recuperación." } },
+      { "value": "S4", "text": { "en": "Remind them you trust them and leave the recovery entirely in their hands.", "es": "Le recuerdas que confías en él/ella y dejas la recuperación completamente en sus manos." } }
+    ]
+  },
+  {
+    "id": 3,
+    "text": {
+      "en": "Your team faces an urgent deadline and roles are unclear. How do you create momentum?",
+      "es": "Tu equipo enfrenta una fecha límite urgente y los roles no están claros. ¿Cómo generas avance?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Assign owners, define the sequence of work, and check progress frequently.", "es": "Asignas responsables, defines la secuencia del trabajo y revisas avances con frecuencia." } },
+      { "value": "S2", "text": { "en": "Set direction, explain tradeoffs, and coach people through priority decisions.", "es": "Marcas dirección, explicas criterios y acompañas al equipo en decisiones de prioridad." } },
+      { "value": "S3", "text": { "en": "Facilitate a quick alignment discussion so the team commits to roles together.", "es": "Facilitas una conversación breve de alineamiento para que el equipo acuerde roles en conjunto." } },
+      { "value": "S4", "text": { "en": "State the deadline and let experienced teammates organize the work themselves.", "es": "Comunicas la fecha límite y permites que personas experimentadas organicen el trabajo." } }
+    ]
+  },
+  {
+    "id": 4,
+    "text": {
+      "en": "A senior expert proposes a new method that could improve results but carries some risk. What do you do?",
+      "es": "Una persona experta propone un método nuevo que podría mejorar resultados, pero implica cierto riesgo. ¿Qué haces?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Require the current method until the new one is fully proven.", "es": "Exiges mantener el método actual hasta que el nuevo esté completamente probado." } },
+      { "value": "S2", "text": { "en": "Discuss the reasoning, define guardrails, and coach the pilot.", "es": "Conversas la lógica, defines límites de seguridad y acompañas el piloto." } },
+      { "value": "S3", "text": { "en": "Explore concerns and support the expert in gaining team commitment.", "es": "Exploras inquietudes y apoyas a la persona experta para lograr compromiso del equipo." } },
+      { "value": "S4", "text": { "en": "Delegate the experiment and ask for outcomes at agreed review points.", "es": "Delegas el experimento y pides resultados en puntos de revisión acordados." } }
+    ]
+  },
+  {
+    "id": 5,
+    "text": {
+      "en": "A motivated employee is taking on a new responsibility and asks many detailed questions. What is your approach?",
+      "es": "Una persona motivada asume una nueva responsabilidad y hace muchas preguntas detalladas. ¿Cuál es tu enfoque?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Give a clear checklist and tell them exactly when to report back.", "es": "Le das una lista clara y le indicas exactamente cuándo reportar avances." } },
+      { "value": "S2", "text": { "en": "Explain principles, answer questions, and gradually increase their ownership.", "es": "Explicas principios, respondes preguntas y aumentas gradualmente su autonomía." } },
+      { "value": "S3", "text": { "en": "Ask them to propose a plan and offer encouragement as they refine it.", "es": "Le pides proponer un plan y ofreces ánimo mientras lo ajusta." } },
+      { "value": "S4", "text": { "en": "Encourage them to proceed and only involve you if the outcome is at risk.", "es": "Lo animas a avanzar y a involucrarte solo si el resultado está en riesgo." } }
+    ]
+  },
+  {
+    "id": 6,
+    "text": {
+      "en": "Two capable teammates disagree about how to solve a problem. How do you lead the moment?",
+      "es": "Dos personas capaces no están de acuerdo sobre cómo resolver un problema. ¿Cómo lideras el momento?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Make the decision, assign actions, and move the work forward.", "es": "Tomas la decisión, asignas acciones y haces avanzar el trabajo." } },
+      { "value": "S2", "text": { "en": "Compare options, explain decision criteria, and guide them to a practical choice.", "es": "Comparas opciones, explicas criterios de decisión y los guías hacia una elección práctica." } },
+      { "value": "S3", "text": { "en": "Facilitate a discussion so both feel heard and can commit to the path.", "es": "Facilitas una conversación para que ambos se sientan escuchados y se comprometan con el camino." } },
+      { "value": "S4", "text": { "en": "Ask them to resolve it and inform you of the decision.", "es": "Les pides resolverlo y comunicarte la decisión." } }
+    ]
+  },
+  {
+    "id": 7,
+    "text": {
+      "en": "A team repeatedly misses a routine standard that everyone understands. What do you emphasize?",
+      "es": "Un equipo incumple repetidamente un estándar rutinario que todos entienden. ¿Qué enfatizas?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Restate the standard, assign accountability, and track compliance visibly.", "es": "Reafirmas el estándar, asignas responsabilidad y haces seguimiento visible del cumplimiento." } },
+      { "value": "S2", "text": { "en": "Explain the impact, review the process, and coach consistent execution.", "es": "Explicas el impacto, revisas el proceso y acompañas una ejecución consistente." } },
+      { "value": "S3", "text": { "en": "Ask what is getting in the way and help the team remove barriers.", "es": "Preguntas qué está interfiriendo y ayudas al equipo a remover obstáculos." } },
+      { "value": "S4", "text": { "en": "Let the team decide how to restore the standard and report results.", "es": "Permites que el equipo decida cómo recuperar el estándar y reporte resultados." } }
+    ]
+  },
+  {
+    "id": 8,
+    "text": {
+      "en": "An experienced team is delivering well and asks for more autonomy. What is most appropriate?",
+      "es": "Un equipo experimentado entrega buenos resultados y pide más autonomía. ¿Qué es lo más apropiado?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Keep close control because consistency matters.", "es": "Mantienes control cercano porque la consistencia importa." } },
+      { "value": "S2", "text": { "en": "Explain how autonomy will work and coach them through the transition.", "es": "Explicas cómo funcionará la autonomía y acompañas la transición." } },
+      { "value": "S3", "text": { "en": "Discuss boundaries together and support their ownership.", "es": "Conversan límites en conjunto y apoyas su sentido de propiedad." } },
+      { "value": "S4", "text": { "en": "Delegate outcomes, agree on review points, and step back.", "es": "Delegas resultados, acuerdas puntos de revisión y das un paso atrás." } }
+    ]
+  },
+  {
+    "id": 9,
+    "text": {
+      "en": "A teammate has skill but low motivation for an important assignment. What do you do first?",
+      "es": "Una persona tiene habilidad pero baja motivación para una asignación importante. ¿Qué haces primero?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Specify expectations and deadlines so performance is not optional.", "es": "Especificas expectativas y plazos para que el desempeño no sea opcional." } },
+      { "value": "S2", "text": { "en": "Explain why the assignment matters and coach through resistance.", "es": "Explicas por qué la asignación importa y acompañas la resistencia." } },
+      { "value": "S3", "text": { "en": "Explore what would make the work meaningful and remove commitment blockers.", "es": "Exploras qué haría significativo el trabajo y quitas bloqueos de compromiso." } },
+      { "value": "S4", "text": { "en": "Let them decide how to meet the outcome because they know the work.", "es": "Le permites decidir cómo cumplir el resultado porque conoce el trabajo." } }
+    ]
+  },
+  {
+    "id": 10,
+    "text": {
+      "en": "Your organization introduces a new strategy that the team does not fully understand. How do you respond?",
+      "es": "La organización introduce una nueva estrategia que el equipo no comprende del todo. ¿Cómo respondes?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Translate the strategy into immediate actions and assign responsibilities.", "es": "Traduces la estrategia en acciones inmediatas y asignas responsabilidades." } },
+      { "value": "S2", "text": { "en": "Explain the rationale, connect it to team goals, and coach new behaviors.", "es": "Explicas la lógica, la conectas con metas del equipo y acompañas nuevos comportamientos." } },
+      { "value": "S3", "text": { "en": "Invite questions and help the team shape how they will commit to it.", "es": "Invitas preguntas y ayudas al equipo a definir cómo se comprometerá." } },
+      { "value": "S4", "text": { "en": "Share the strategic outcome and let the team translate it independently.", "es": "Compartes el resultado estratégico y dejas que el equipo lo traduzca de forma independiente." } }
+    ]
+  },
+  {
+    "id": 11,
+    "text": {
+      "en": "A direct report is ready to lead a project but has never managed stakeholders before. What support fits?",
+      "es": "Una persona está lista para liderar un proyecto, pero nunca ha gestionado stakeholders. ¿Qué apoyo encaja?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Give a stakeholder script, meeting cadence, and approval process.", "es": "Le das un guion para stakeholders, cadencia de reuniones y proceso de aprobación." } },
+      { "value": "S2", "text": { "en": "Coach stakeholder strategy while letting them practice and learn.", "es": "Acompañas la estrategia de stakeholders mientras practica y aprende." } },
+      { "value": "S3", "text": { "en": "Help them think through relationships and build confidence in their approach.", "es": "Le ayudas a pensar las relaciones y ganar confianza en su enfoque." } },
+      { "value": "S4", "text": { "en": "Delegate the project fully and ask for milestone updates.", "es": "Delegas el proyecto por completo y pides actualizaciones por hitos." } }
+    ]
+  },
+  {
+    "id": 12,
+    "text": {
+      "en": "A team is enthusiastic about a goal but lacks the technical competence to execute it. What do you provide?",
+      "es": "Un equipo está entusiasmado con una meta pero carece de competencia técnica para ejecutarla. ¿Qué proporcionas?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Detailed instructions, task sequencing, and close supervision.", "es": "Instrucciones detalladas, secuencia de tareas y supervisión cercana." } },
+      { "value": "S2", "text": { "en": "Training, explanation, coaching, and frequent feedback.", "es": "Capacitación, explicación, coaching y retroalimentación frecuente." } },
+      { "value": "S3", "text": { "en": "Encouragement and shared decision-making about how they want to learn.", "es": "Ánimo y toma de decisiones compartida sobre cómo quieren aprender." } },
+      { "value": "S4", "text": { "en": "A clear outcome with freedom to choose the method.", "es": "Un resultado claro con libertad para elegir el método." } }
+    ]
+  },
+  {
+    "id": 13,
+    "text": {
+      "en": "A high-performing specialist is working on a complex deliverable. What does effective leadership look like?",
+      "es": "Un especialista de alto desempeño trabaja en un entregable complejo. ¿Cómo se ve un liderazgo efectivo?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Break the deliverable into required steps and approve each stage.", "es": "Divides el entregable en pasos obligatorios y apruebas cada etapa." } },
+      { "value": "S2", "text": { "en": "Discuss the approach and coach them through key decisions.", "es": "Conversas el enfoque y acompañas decisiones clave." } },
+      { "value": "S3", "text": { "en": "Offer a sounding board when they want input.", "es": "Ofreces ser una caja de resonancia cuando quiera conversar." } },
+      { "value": "S4", "text": { "en": "Set the outcome and trust them to execute with minimal oversight.", "es": "Defines el resultado y confías en que ejecute con mínima supervisión." } }
+    ]
+  },
+  {
+    "id": 14,
+    "text": {
+      "en": "A group is stuck because everyone is waiting for your approval. What adjustment do you make?",
+      "es": "Un grupo está detenido porque todos esperan tu aprobación. ¿Qué ajuste haces?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Clarify exactly which decisions still require your approval.", "es": "Aclaras exactamente qué decisiones aún requieren tu aprobación." } },
+      { "value": "S2", "text": { "en": "Explain decision principles and coach them to apply those principles.", "es": "Explicas principios de decisión y los acompañas para aplicarlos." } },
+      { "value": "S3", "text": { "en": "Discuss what confidence they need to make more decisions themselves.", "es": "Conversas qué confianza necesitan para tomar más decisiones por sí mismos." } },
+      { "value": "S4", "text": { "en": "Delegate decision authority and ask them to escalate only exceptions.", "es": "Delegas autoridad de decisión y pides escalar solo excepciones." } }
+    ]
+  },
+  {
+    "id": 15,
+    "text": {
+      "en": "A new process must be adopted quickly across the team. What is your first leadership move?",
+      "es": "Un nuevo proceso debe adoptarse rápidamente en el equipo. ¿Cuál es tu primer movimiento de liderazgo?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Publish exact steps, owners, and compliance expectations.", "es": "Publicas pasos exactos, responsables y expectativas de cumplimiento." } },
+      { "value": "S2", "text": { "en": "Explain the process, why it matters, and coach early adoption.", "es": "Explicas el proceso, por qué importa y acompañas la adopción inicial." } },
+      { "value": "S3", "text": { "en": "Invite feedback and support the team in adapting habits.", "es": "Invitas retroalimentación y apoyas al equipo para adaptar hábitos." } },
+      { "value": "S4", "text": { "en": "Set adoption targets and let each area implement in its own way.", "es": "Defines metas de adopción y dejas que cada área implemente a su manera." } }
+    ]
+  },
+  {
+    "id": 16,
+    "text": {
+      "en": "A reliable employee asks to handle a client issue without your involvement. How do you respond?",
+      "es": "Una persona confiable pide manejar un problema con un cliente sin tu intervención. ¿Cómo respondes?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Provide specific instructions for the client conversation.", "es": "Das instrucciones específicas para la conversación con el cliente." } },
+      { "value": "S2", "text": { "en": "Talk through the approach and coach likely scenarios.", "es": "Conversan el enfoque y posibles escenarios." } },
+      { "value": "S3", "text": { "en": "Ask what support they want and encourage their judgment.", "es": "Preguntas qué apoyo quiere y animas su criterio." } },
+      { "value": "S4", "text": { "en": "Trust them to handle it and ask for a brief outcome update.", "es": "Confías en que lo maneje y pides una breve actualización del resultado." } }
+    ]
+  },
+  {
+    "id": 17,
+    "text": {
+      "en": "Performance is low and the person does not yet recognize the gap. What do you do?",
+      "es": "El desempeño es bajo y la persona aún no reconoce la brecha. ¿Qué haces?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "State the gap clearly, define required behavior, and schedule close follow-up.", "es": "Nombras la brecha con claridad, defines el comportamiento requerido y agendas seguimiento cercano." } },
+      { "value": "S2", "text": { "en": "Explain the gap, listen briefly, and coach a specific improvement plan.", "es": "Explicas la brecha, escuchas brevemente y acompañas un plan específico de mejora." } },
+      { "value": "S3", "text": { "en": "Focus first on their perspective and help them discover the gap.", "es": "Te enfocas primero en su perspectiva y le ayudas a descubrir la brecha." } },
+      { "value": "S4", "text": { "en": "Let them evaluate their own performance and decide next steps.", "es": "Dejas que evalúe su propio desempeño y decida próximos pasos." } }
+    ]
+  },
+  {
+    "id": 18,
+    "text": {
+      "en": "A project team has strong technical skills but is hesitant to make tradeoff decisions. How do you help?",
+      "es": "Un equipo de proyecto tiene habilidades técnicas fuertes, pero duda al tomar decisiones de compromiso. ¿Cómo ayudas?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Make the tradeoffs yourself and assign the resulting tasks.", "es": "Tomas las decisiones de compromiso y asignas las tareas resultantes." } },
+      { "value": "S2", "text": { "en": "Teach the decision criteria and coach them through the first few tradeoffs.", "es": "Enseñas criterios de decisión y acompañas las primeras decisiones." } },
+      { "value": "S3", "text": { "en": "Facilitate confidence and alignment so they can decide together.", "es": "Facilitas confianza y alineamiento para que decidan en conjunto." } },
+      { "value": "S4", "text": { "en": "Delegate the tradeoff decisions and review only the final rationale.", "es": "Delegas las decisiones y revisas solo la justificación final." } }
+    ]
+  },
+  {
+    "id": 19,
+    "text": {
+      "en": "A new hire is eager but confused after training. What is the next best step?",
+      "es": "Una persona recién contratada está motivada pero confundida después de la capacitación. ¿Cuál es el mejor siguiente paso?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Give one clear task, exact instructions, and a short feedback cycle.", "es": "Le das una tarea clara, instrucciones exactas y un ciclo corto de retroalimentación." } },
+      { "value": "S2", "text": { "en": "Re-teach the key concepts and coach their first independent attempt.", "es": "Vuelves a enseñar los conceptos clave y acompañas su primer intento independiente." } },
+      { "value": "S3", "text": { "en": "Ask where they feel stuck and encourage them to choose a learning path.", "es": "Preguntas dónde se siente bloqueado y lo animas a elegir una ruta de aprendizaje." } },
+      { "value": "S4", "text": { "en": "Let them experiment and come back when they have questions.", "es": "Le permites experimentar y volver cuando tenga preguntas." } }
+    ]
+  },
+  {
+    "id": 20,
+    "text": {
+      "en": "A mature team wants to redesign its workflow. What is your role?",
+      "es": "Un equipo maduro quiere rediseñar su flujo de trabajo. ¿Cuál es tu rol?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Control the redesign to keep it aligned with current standards.", "es": "Controlas el rediseño para mantenerlo alineado con estándares actuales." } },
+      { "value": "S2", "text": { "en": "Guide the redesign criteria and coach them through implications.", "es": "Guías los criterios de rediseño y acompañas sus implicancias." } },
+      { "value": "S3", "text": { "en": "Support their discussion and help them include all relevant voices.", "es": "Apoyas su conversación y ayudas a incluir todas las voces relevantes." } },
+      { "value": "S4", "text": { "en": "Delegate the redesign and ask for the final operating agreement.", "es": "Delegas el rediseño y pides el acuerdo operativo final." } }
+    ]
+  },
+  {
+    "id": 21,
+    "text": {
+      "en": "Someone repeatedly asks for reassurance even though they know the task. How do you respond?",
+      "es": "Alguien pide seguridad repetidamente aunque sabe hacer la tarea. ¿Cómo respondes?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Give exact approval rules so they know when to ask and when to act.", "es": "Das reglas exactas de aprobación para que sepa cuándo preguntar y cuándo actuar." } },
+      { "value": "S2", "text": { "en": "Explain how to judge the work and coach them to self-check.", "es": "Explicas cómo evaluar el trabajo y lo acompañas para auto-revisarse." } },
+      { "value": "S3", "text": { "en": "Build confidence by asking what decision they would make and affirming sound judgment.", "es": "Construyes confianza preguntando qué decisión tomaría y validando buen criterio." } },
+      { "value": "S4", "text": { "en": "Stop approving routine choices and hold them accountable for the outcome.", "es": "Dejas de aprobar decisiones rutinarias y lo haces responsable del resultado." } }
+    ]
+  },
+  {
+    "id": 22,
+    "text": {
+      "en": "A team is motivated but divided on priorities. What leadership behavior is most useful?",
+      "es": "Un equipo está motivado pero dividido en prioridades. ¿Qué comportamiento de liderazgo es más útil?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Rank the priorities and assign immediate next steps.", "es": "Ordenas las prioridades y asignas próximos pasos inmediatos." } },
+      { "value": "S2", "text": { "en": "Explain priority criteria and coach the team toward a shared plan.", "es": "Explicas criterios de prioridad y acompañas al equipo hacia un plan compartido." } },
+      { "value": "S3", "text": { "en": "Facilitate dialogue until the team owns a shared commitment.", "es": "Facilitas diálogo hasta que el equipo asuma un compromiso compartido." } },
+      { "value": "S4", "text": { "en": "Let the team choose priorities and tell you the final decision.", "es": "Dejas que el equipo elija prioridades y te comunique la decisión final." } }
+    ]
+  },
+  {
+    "id": 23,
+    "text": {
+      "en": "A delegated initiative starts drifting from the intended outcome. What is your adjustment?",
+      "es": "Una iniciativa delegada empieza a desviarse del resultado esperado. ¿Qué ajuste haces?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Reclaim control, define corrective steps, and increase oversight.", "es": "Retomas control, defines pasos correctivos y aumentas supervisión." } },
+      { "value": "S2", "text": { "en": "Clarify the outcome, explain the gap, and coach the team back on track.", "es": "Aclaras el resultado, explicas la brecha y acompañas al equipo para retomar el rumbo." } },
+      { "value": "S3", "text": { "en": "Discuss what changed and support the team in recommitting to the outcome.", "es": "Conversas qué cambió y apoyas al equipo para volver a comprometerse con el resultado." } },
+      { "value": "S4", "text": { "en": "Ask the owner to correct course and report the revised plan.", "es": "Pides al responsable corregir el rumbo y reportar el plan revisado." } }
+    ]
+  },
+  {
+    "id": 24,
+    "text": {
+      "en": "You are deciding how much involvement to keep in a stable, expert-led area. What guides you?",
+      "es": "Estás decidiendo cuánto involucrarte en un área estable liderada por expertos. ¿Qué te guía?"
+    },
+    "options": [
+      { "value": "S1", "text": { "en": "Stay close so standards remain consistent.", "es": "Mantenerte cerca para que los estándares sigan consistentes." } },
+      { "value": "S2", "text": { "en": "Keep explaining context and coaching decisions as needed.", "es": "Seguir explicando contexto y acompañando decisiones cuando sea necesario." } },
+      { "value": "S3", "text": { "en": "Remain available as a partner while they lead the work.", "es": "Mantenerte disponible como socio mientras lideran el trabajo." } },
+      { "value": "S4", "text": { "en": "Delegate authority, focus on outcomes, and reduce routine involvement.", "es": "Delegar autoridad, enfocarte en resultados y reducir la participación rutinaria." } }
+    ]
+  }
+]
